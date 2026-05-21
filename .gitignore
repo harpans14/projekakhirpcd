@@ -1,0 +1,34 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.env/
+
+# Output hasil edge detection
+hasil/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Jupyter (jika ada)
+.ipynb_checkpoints/
+
+# Dataset (terlalu besar untuk git)
+PlantVillage/
+
+# Pip
+*.egg-info/
+dist/
+build/
